@@ -1,12 +1,12 @@
 {
-  "crawled_at": "2026-11-30T05:23:59.581824+00:00",
+  "crawled_at": "2026-12-01T13:19:06.424601+00:00",
   "total": 41,
   "contests": [
     {
       "name": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
       "org": "뉴테이크",
       "deadline": "",
-      "dday": "D-36",
+      "dday": "D-35",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -15,17 +15,8 @@
       "name": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
       "org": "(주)아캐인",
       "deadline": "",
-      "dday": "D-13",
+      "dday": "D-12",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112343",
-      "source": "위비티",
-      "category": "웹/모바일/IT"
-    },
-    {
-      "name": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
-      "org": "매경미디어",
-      "deadline": "",
-      "dday": "D-0",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112073",
       "source": "위비티",
       "category": "웹/모바일/IT"
     },
@@ -33,8 +24,17 @@
       "name": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
       "org": "Da-Ho Construction Co., Ltd.",
       "deadline": "",
-      "dday": "D-46",
+      "dday": "D-45",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
+      "source": "위비티",
+      "category": "웹/모바일/IT"
+    },
+    {
+      "name": "2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
+      "org": "사립학교교직원연금공단",
+      "deadline": "",
+      "dday": "D-8",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112601",
       "source": "위비티",
       "category": "웹/모바일/IT"
     },
@@ -42,7 +42,7 @@
       "name": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
       "org": "국토안전관리원",
       "deadline": "",
-      "dday": "D-10",
+      "dday": "D-9",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112568",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -51,7 +51,7 @@
       "name": "2026 제5회 대국민 K-water AI 경진대회",
       "org": "한국수자원공사",
       "deadline": "",
-      "dday": "D-6",
+      "dday": "D-5",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112565",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -60,7 +60,7 @@
       "name": "대구광역시 남구 AI 행정혁신 경진대회",
       "org": "대구광역시 남구청, 계명대학교 창업지원단",
       "deadline": "",
-      "dday": "D-9",
+      "dday": "D-8",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112549",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -69,7 +69,7 @@
       "name": "2026년 서울교육 AI 활용 공모전",
       "org": "서울특별시동부교육지원청",
       "deadline": "",
-      "dday": "D-11",
+      "dday": "D-10",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112438",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -78,17 +78,8 @@
       "name": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
       "org": "세종사이버대학교",
       "deadline": "",
-      "dday": "D-20",
+      "dday": "D-19",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
-      "source": "위비티",
-      "category": "웹/모바일/IT"
-    },
-    {
-      "name": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
-      "org": "대구광역시,대구창조경제혁신센터",
-      "deadline": "",
-      "dday": "D-0",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112236",
       "source": "위비티",
       "category": "웹/모바일/IT"
     },
@@ -96,7 +87,7 @@
       "name": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
       "org": "한국체육산업개발(주)",
       "deadline": "",
-      "dday": "D-1",
+      "dday": "D-0",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112160",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -105,7 +96,7 @@
       "name": "2026 AI 플레이 콘텐츠 제작 공모전",
       "org": "중앙대학교",
       "deadline": "",
-      "dday": "D-31",
+      "dday": "D-30",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -129,19 +120,37 @@
       "category": "웹/모바일/IT"
     },
     {
-      "name": "건강보험심사평가원 광고 온에어 기념 이벤트",
-      "org": "건강보험심사평가원",
+      "name": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
+      "org": "대구광역시,대구창조경제혁신센터",
       "deadline": "",
       "dday": "",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112063",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112236",
       "source": "위비티",
       "category": "웹/모바일/IT"
+    },
+    {
+      "name": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
+      "org": "매경미디어",
+      "deadline": "",
+      "dday": "",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112073",
+      "source": "위비티",
+      "category": "웹/모바일/IT"
+    },
+    {
+      "name": "2027 레드버튼 보드게임 공모전",
+      "org": "(주)레드버튼",
+      "deadline": "",
+      "dday": "D-89",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112650",
+      "source": "위비티",
+      "category": "게임/소프트웨어"
     },
     {
       "name": "2026 제천시장배 전국 e-스포츠 대회",
       "org": "제천시",
       "deadline": "",
-      "dday": "D-7",
+      "dday": "D-6",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112329",
       "source": "위비티",
       "category": "게임/소프트웨어"
@@ -150,17 +159,8 @@
       "name": "2026 saaskr 게임 어워드 - AI로 만든 웹게임 연말 시상",
       "org": "saaskr",
       "deadline": "",
-      "dday": "D-20",
+      "dday": "D-19",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112277",
-      "source": "위비티",
-      "category": "게임/소프트웨어"
-    },
-    {
-      "name": "제1회 한아전 게임 시나리오·그래픽 공모전",
-      "org": "한국IT전문학교",
-      "deadline": "",
-      "dday": "D-0",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=110305",
       "source": "위비티",
       "category": "게임/소프트웨어"
     },
@@ -264,11 +264,38 @@
       "category": "게임/소프트웨어"
     },
     {
+      "name": "2026 초등 국어 교과서 단원 설계 콘테스트",
+      "org": "(주)미래엔",
+      "deadline": "",
+      "dday": "D-30",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010017",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "Scientific Figure 학생상 과학 논문 그림 공모",
+      "org": "Scientific Figure",
+      "deadline": "",
+      "dday": "D-76",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611230005",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
       "name": "제2회 WATER KOREA 대학(원)생 논문 공모전",
       "org": "한국상하수도협회",
       "deadline": "",
-      "dday": "D-46",
+      "dday": "D-45",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611200016",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "Google Gemini Tasks 우수 활용사례 공모전",
+      "org": "#TeamGemini",
+      "deadline": "",
+      "dday": "D-1",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611270032",
       "source": "콘테스트코리아",
       "category": "학문/과학/IT"
     },
@@ -276,7 +303,7 @@
       "name": "「2026 비 마이 에이전트(Be My Agent) 공모전」",
       "org": "과학기술정보통신부, NIA(한국지능정보사회진흥원)",
       "deadline": "",
-      "dday": "D-11",
+      "dday": "D-10",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611270025",
       "source": "콘테스트코리아",
       "category": "학문/과학/IT"
@@ -285,7 +312,7 @@
       "name": "제 6회 WONDERCHILD 창의발명대회",
       "org": "매일경제  MBN",
       "deadline": "",
-      "dday": "D-45",
+      "dday": "D-44",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611270024",
       "source": "콘테스트코리아",
       "category": "학문/과학/IT"
@@ -294,7 +321,7 @@
       "name": "제14회 국제 e-모빌리티 엑스포 제3회 청소년 국제 컨퍼런스(학술 대회)",
       "org": "국제e-모빌리티엑스포조직위원회, 미디어제주",
       "deadline": "",
-      "dday": "D-70",
+      "dday": "D-69",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611250007",
       "source": "콘테스트코리아",
       "category": "학문/과학/IT"
@@ -303,7 +330,7 @@
       "name": "2027 협성장학생 선발",
       "org": "(재)협성문화재단",
       "deadline": "",
-      "dday": "D-35",
+      "dday": "D-34",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611230032",
       "source": "콘테스트코리아",
       "category": "학문/과학/IT"
@@ -312,7 +339,7 @@
       "name": "2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)",
       "org": "서울특별시",
       "deadline": "",
-      "dday": "D-7",
+      "dday": "D-6",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611230028",
       "source": "콘테스트코리아",
       "category": "학문/과학/IT"
@@ -321,7 +348,7 @@
       "name": "2026 대구 로컬AI그라운드 지역문제 해결형 AI활용 경진대회",
       "org": "대구광역시, 대구창조경제혁신센터",
       "deadline": "",
-      "dday": "D-0",
+      "dday": "",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611220001",
       "source": "콘테스트코리아",
       "category": "학문/과학/IT"
@@ -330,7 +357,7 @@
       "name": "2026 saaskr 게임 어워드",
       "org": "saaskr",
       "deadline": "",
-      "dday": "D-20",
+      "dday": "D-19",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611130021",
       "source": "콘테스트코리아",
       "category": "학문/과학/IT"
@@ -339,35 +366,8 @@
       "name": "제 3회 스마트그리드 아이디어 공모전",
       "org": "한국스마트그리드협회",
       "deadline": "",
-      "dday": "D-24",
+      "dday": "D-23",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611190035",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "「2026 강원 차세대 과학전문가상」 공모전",
-      "org": "(재)강원연구개발지원단",
-      "deadline": "",
-      "dday": "D-0",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611170043",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
-      "org": "Superb AI × BDAI",
-      "deadline": "",
-      "dday": "D-41",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611170034",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "2026년 연수원 [전국민 우수문항 공모전]",
-      "org": "한국해양수산연수원",
-      "deadline": "",
-      "dday": "",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611090067",
       "source": "콘테스트코리아",
       "category": "학문/과학/IT"
     }
