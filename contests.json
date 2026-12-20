@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-19T03:17:58.732697+00:00",
-  "total": 39,
+  "crawled_at": "2026-12-20T02:59:53.005866+00:00",
+  "total": 28,
   "contests": [
     {
       "name": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
@@ -253,105 +253,6 @@
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=111767",
       "source": "위비티",
       "category": "게임/소프트웨어"
-    },
-    {
-      "name": "2027 공익·인권 모의재판 경연대회",
-      "org": "서울대학교 법학전문대학원 공익법률센터·한국인권학회·인권법학회·한국형사법무정책연구원",
-      "deadline": "",
-      "dday": "D-5",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612080031",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
-      "org": "과학기술정보통신부",
-      "deadline": "",
-      "dday": "D-19",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612160001",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "제2회 BUSAN CONTENTS 경진대회",
-      "org": "rydbrqn. qntksrhkddurtl, gksrnrdusrnwoeks dhl",
-      "deadline": "",
-      "dday": "D-8",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612070062",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "제11회 청소년 국제 학술논문대회 (11th IJAC)",
-      "org": "(사)사람과세계경영학회(P&GBA)",
-      "deadline": "",
-      "dday": "D-91",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612140029",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "2026년 12월 KESEL 다 함께 Christmas 영어 말하기 대회 with Compass Publishing & e-future",
-      "org": "한국영어말하기평가연구소 KESEL",
-      "deadline": "",
-      "dday": "D-10",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612140012",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "첫선 — 제1회 AI 창작·메이커 등단전",
-      "org": "첫선 by 실속플러스",
-      "deadline": "",
-      "dday": "D-43",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612120001",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집(~'26.12.20)",
-      "org": "한국원자력협력재단",
-      "deadline": "",
-      "dday": "D-1",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612090031",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "「제11회 국민노후보장패널조사 학술대회」 연구계획서 공모",
-      "org": "국민연금공단 국민연금연구원",
-      "deadline": "",
-      "dday": "D-8",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612020032",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "제1회 선봄 AI 박람회",
-      "org": "선봄(SEONBOM)",
-      "deadline": "",
-      "dday": "",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010009",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "2026 서울대 소형 자율드론 챌린지",
-      "org": "서울대학교 ANCHOR 사업단",
-      "deadline": "",
-      "dday": "",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010027",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
-    },
-    {
-      "name": "Curieus Biosimulation Exercise 2027 (CUBE 2027) 참가자 모집",
-      "org": "커넥츠",
-      "deadline": "",
-      "dday": "D-12",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612040054",
-      "source": "콘테스트코리아",
-      "category": "학문/과학/IT"
     }
   ]
 }
