@@ -1,12 +1,12 @@
 {
-  "crawled_at": "2027-01-01T04:48:15.330372+00:00",
-  "total": 28,
+  "crawled_at": "2027-01-02T04:15:09.544188+00:00",
+  "total": 39,
   "contests": [
     {
       "name": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
       "org": "(주)아캐인",
       "deadline": "",
-      "dday": "D-10",
+      "dday": "D-9",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -15,7 +15,7 @@
       "name": "대성 AI영상광고 공모전",
       "org": "대성쎌틱에너시스 × 대성히트에너시스",
       "deadline": "",
-      "dday": "D-16",
+      "dday": "D-15",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113011",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -24,7 +24,7 @@
       "name": "외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비",
       "org": "대교랭귀지스퀘어",
       "deadline": "",
-      "dday": "D-19",
+      "dday": "D-18",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113010",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -33,7 +33,7 @@
       "name": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
       "org": "뉴테이크",
       "deadline": "",
-      "dday": "D-4",
+      "dday": "D-3",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -42,7 +42,7 @@
       "name": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
       "org": "Da-Ho Construction Co., Ltd.",
       "deadline": "",
-      "dday": "D-14",
+      "dday": "D-13",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -51,7 +51,7 @@
       "name": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
       "org": "키움증권",
       "deadline": "",
-      "dday": "D-21",
+      "dday": "D-20",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113148",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -60,7 +60,7 @@
       "name": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
       "org": "(주)딥엑스",
       "deadline": "",
-      "dday": "D-7",
+      "dday": "D-6",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -69,7 +69,7 @@
       "name": "한국인공지능올림피아드 (KOAI) 2027",
       "org": "한국정보기술진흥원",
       "deadline": "",
-      "dday": "D-23",
+      "dday": "D-22",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
       "source": "위비티",
       "category": "웹/모바일/IT"
@@ -141,7 +141,7 @@
       "name": "GenRank.com 개발·영상 공모전 2027",
       "org": "주식회사 어크로스",
       "deadline": "",
-      "dday": "D-10",
+      "dday": "D-9",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112974",
       "source": "위비티",
       "category": "게임/소프트웨어"
@@ -150,7 +150,7 @@
       "name": "제3회 컴투스 글로벌 게임개발 공모전",
       "org": "컴투스",
       "deadline": "",
-      "dday": "D-55",
+      "dday": "D-54",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112947",
       "source": "위비티",
       "category": "게임/소프트웨어"
@@ -159,7 +159,7 @@
       "name": "2027 레드버튼 보드게임 공모전",
       "org": "(주)레드버튼",
       "deadline": "",
-      "dday": "D-58",
+      "dday": "D-57",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112650",
       "source": "위비티",
       "category": "게임/소프트웨어"
@@ -253,6 +253,105 @@
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=111768",
       "source": "위비티",
       "category": "게임/소프트웨어"
+    },
+    {
+      "name": "2027년 1월 KESEL Winter 영어 말하기 대회",
+      "org": "한국영어말하기평가연구소 KESEL",
+      "deadline": "",
+      "dday": "D-25",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612290037",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "KIMUN WORKSHOP 2027",
+      "org": "경희대학교 모의유엔 사무국",
+      "deadline": "",
+      "dday": "",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612220040",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+      "org": "국립경국대학교",
+      "deadline": "",
+      "dday": "",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612280001",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "2027년 (재)혜안재단 제2기 미래장학생(Ⅱ)(대학생) 선발 공모",
+      "org": "(재)혜안재단",
+      "deadline": "",
+      "dday": "D-18",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612210012",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "NPU Physical AI Challenge 2027",
+      "org": "㈜딥엑스, 한국AI반도체팹리스산업협회, 서울대학교 AI반도체대학원사업단",
+      "deadline": "",
+      "dday": "D-6",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612190008",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "제1회 AI 문해력 경진대회",
+      "org": "국제AI실무자격검정원",
+      "deadline": "",
+      "dday": "D-29",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612270001",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "2027 WEC 영어말하기대회 대전",
+      "org": "세계언어교육사",
+      "deadline": "",
+      "dday": "D-308",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240031",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "2027 전국 영어말하기대회 (WEC English Speech Contest)",
+      "org": "세계언어교육사",
+      "deadline": "",
+      "dday": "D-238",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240030",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "제1회 GSC 글로벌영어말하기대회 참가자 모집 (유치부, 초등, 중고등, 대학, 일반)",
+      "org": "GSC 글로벌영어말하기대회 운영위원회",
+      "deadline": "",
+      "dday": "D-51",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240021",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "2027 제11회 ACO 아시아창의력올림피아드",
+      "org": "한국학교발명협회",
+      "deadline": "",
+      "dday": "D-29",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240020",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
+    },
+    {
+      "name": "2027 GSA 영어 말하기 대회",
+      "org": "글로벌스피치협회",
+      "deadline": "",
+      "dday": "D-224",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240005",
+      "source": "콘테스트코리아",
+      "category": "학문/과학/IT"
     }
   ]
 }
